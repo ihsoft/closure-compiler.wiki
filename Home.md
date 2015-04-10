@@ -1,23 +1,7 @@
-## Common wiki pages
+This is a tune up version of Clousre Compiler. It's main purpose is to introduce small fixes/features to the main branch. It's mostly a private project but if you wish to contribute - you're welcome. All fixes and efatures are to be state here.
 
-* [FAQ](https://github.com/google/closure-compiler/wiki/FAQ)
-* [Binary Downloads](https://github.com/google/closure-compiler/wiki/Binary-Downloads)
-* [Contributors](https://github.com/google/closure-compiler/wiki/Contributors)
-* [Compiler Assumptions](https://github.com/google/closure-compiler/wiki/Compiler-Assumptions)
+Fixes:
+* Added UTF-8 encoding to all java targets. Wihtout this argument build may fail on Windows platform.
 
-### Compiler Options
-
-* [Experimental Type Based Property Renaming](https://github.com/google/closure-compiler/wiki/Experimental-Type-Based-Property-Renaming)
-* [JS Conformance](https://github.com/google/closure-compiler/wiki/JS-Conformance)
-* [Manage Closure Dependencies](https://github.com/google/closure-compiler/wiki/Manage-Closure-Dependencies)
-* [Warnings](https://github.com/google/closure-compiler/wiki/Warnings)
-
-### Typing
-
-* [Annotating Types](https://github.com/google/closure-compiler/wiki/Annotating-Types)
-* [Externs for Common Libraries](https://github.com/google/closure-compiler/wiki/Externs-For-Common-Libraries)
-
-### Refactoring
-
-* [RefasterJS](https://github.com/google/closure-compiler/wiki/RefasterJS)
-
+Features:
+* TBD
